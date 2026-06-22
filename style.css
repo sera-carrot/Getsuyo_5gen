@@ -1,0 +1,71 @@
+.service {
+    font-size: 30px;
+    text-align: center;
+    background-color: #d4d9f4;
+     padding:1px 50px;
+     width: fit-content;
+     vertical-align: middle;
+     margin: 0;
+     line-height: 0;
+}
+
+
+.syuppin {
+    font-size: 15px;
+    background-color: #e20000;
+    text-align: center;
+    padding: 10px;
+     width: 80px;
+     height: fit-content;
+     vertical-align: middle;
+     line-height: 0;
+}
+
+.header{
+    display: flex;
+    align-items: center; 
+    justify-content:space-between;
+} 
+
+h3  {
+    font-size: 30px;
+
+    color: #ff0000;
+}
+
+ul{
+    font-size: 20px;
+  
+    color: #000000;
+}
+.nin {
+    display: block;
+    width: 200px;
+    height: 150px;
+    background-color: #000000;
+    margin: 20px 0;
+    object-fit: cover;
+}
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+.category {
+    display: block;
+    margin:10px;
+    width: 350px;
+    margin-right: 50px;
+}
+.gazou {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+/* .nin {
+    width: 200px;
+    height: 200px;
+    background-color: #000000;
+    margin: 20px 0;
+    object-fit: cover;
+} */
